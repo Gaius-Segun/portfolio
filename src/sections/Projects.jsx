@@ -1,5 +1,5 @@
 import { useEffect, useRef } from "react";
-import cafeteriaScreenshot from "../assets/cafeteria-1.png.png";
+import cafeteriaScreenshot from "../assets/cafeteria-1.png.png.png";
 
 const projects = [
   {

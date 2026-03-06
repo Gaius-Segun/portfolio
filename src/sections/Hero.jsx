@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import cafeteriaScreenshot from "../assets/cafeteria-2.png.png";
+import cafeteriaScreenshot from "../assets/your-coding-image.jpg.webp";
 
 const LINKS = {
   githubProfile: "https://github.com/Gaius-Segun",
@@ -331,72 +331,55 @@ export default function Hero() {
             </div>
           </div>
 
-          {/* ── Right Column — Featured Card ── */}
-          <div className="anim-card d-400 anim-float flex justify-end">
-            <div className="featured-card glass-card rounded-3xl p-6 shadow-2xl relative overflow-hidden w-full max-w-md">
-              {/* Inner glow top */}
-              <div className="absolute top-0 left-0 right-0 h-px"
-                style={{ background: "linear-gradient(90deg, transparent, rgba(251,191,36,0.4), transparent)" }} />
+          {/* ── Right Column — Visual Card ── */}
+<div className="anim-card d-400 anim-float flex justify-end">
+  <div className="featured-card glass-card rounded-3xl p-6 shadow-2xl relative overflow-hidden w-full max-w-md">
+    {/* Inner glow top */}
+    <div className="absolute top-0 left-0 right-0 h-px"
+      style={{ background: "linear-gradient(90deg, transparent, rgba(251,191,36,0.4), transparent)" }} />
 
-              <div className="flex items-center justify-between">
-                <p className="text-xs text-neutral-500 uppercase tracking-widest">Featured Project</p>
-                <span
-                  className="rounded-full px-3 py-1 text-xs font-medium text-amber-300"
-                  style={{ background: "rgba(251,191,36,0.1)", border: "1px solid rgba(251,191,36,0.2)" }}
-                >
-                  React
-                </span>
-              </div>
+    {/* Image area — swap src with your coding image */}
+    <div className="screenshot-wrap border border-white/10" style={{ borderRadius: "18px" }}>
+      <img
+        src={cafeteriaScreenshot}
+        alt="Developer at work"
+        className="w-full object-cover"
+        style={{ height: "320px" }}
+        loading="lazy"
+      />
+      {/* Overlay gradient for depth */}
+      <div className="absolute inset-0 pointer-events-none"
+        style={{
+          background: "linear-gradient(180deg, transparent 40%, rgba(0,0,0,0.6) 100%)",
+          borderRadius: "18px"
+        }}
+      />
+    </div>
 
-              <h2 className="mt-3 text-2xl font-bold text-white" style={{ fontFamily: "'Syne', sans-serif" }}>
-                Office Cafeteria System
-              </h2>
+    {/* Caption row */}
+    <div className="mt-5 flex items-center justify-between">
+      <div>
+        <p className="text-sm font-semibold text-white">Building in public</p>
+        <p className="text-xs text-neutral-500 mt-0.5">React · Tailwind · Vite</p>
+      </div>
+      <span
+        className="rounded-full px-3 py-1 text-xs font-medium text-amber-300"
+        style={{ background: "rgba(251,191,36,0.1)", border: "1px solid rgba(251,191,36,0.2)" }}
+      >
+        Open to work
+      </span>
+    </div>
 
-              <p className="mt-2 text-sm text-neutral-400 leading-relaxed">
-                Ordering + dashboard UI with dynamic menu rendering and reusable components.
-              </p>
+    <div className="mt-4 flex items-center gap-2">
+      <div style={{ width: "1rem", height: "1px", background: "rgba(251,191,36,0.4)" }} />
+      <p className="text-xs text-neutral-500">Available for frontend roles</p>
+    </div>
 
-              {/* Screenshot */}
-              <div className="screenshot-wrap mt-5 border border-white/10">
-                <img
-                  src={cafeteriaScreenshot}
-                  alt="Office Cafeteria System screenshot"
-                  className="h-52 w-full object-cover"
-                  loading="lazy"
-                />
-              </div>
-
-              {/* Card buttons */}
-              <div className="mt-5 flex flex-wrap gap-3">
-                <a
-                  href={LINKS.cafeteriaLive}
-                  className="btn-primary rounded-xl px-4 py-2 text-sm font-medium text-white"
-                  style={{ background: "rgba(255,255,255,0.1)", border: "1px solid rgba(255,255,255,0.1)" }}
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  Live Demo ↗
-                </a>
-                <a
-                  href={LINKS.cafeteriaRepo}
-                  className="btn-ghost rounded-xl border border-white/10 px-4 py-2 text-sm text-neutral-300"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  GitHub
-                </a>
-              </div>
-
-              <div className="mt-4 flex items-center gap-2">
-                <div style={{ width: "1rem", height: "1px", background: "rgba(251,191,36,0.4)" }} />
-                <p className="text-xs text-neutral-500">More projects below</p>
-              </div>
-
-              {/* Bottom inner glow */}
-              <div className="absolute bottom-0 left-0 right-0 h-px"
-                style={{ background: "linear-gradient(90deg, transparent, rgba(255,255,255,0.06), transparent)" }} />
-            </div>
-          </div>
+    {/* Bottom inner glow */}
+    <div className="absolute bottom-0 left-0 right-0 h-px"
+      style={{ background: "linear-gradient(90deg, transparent, rgba(255,255,255,0.06), transparent)" }} />
+  </div>
+</div>
 
         </div>
       </div>
